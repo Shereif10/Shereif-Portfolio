@@ -4,7 +4,6 @@ import About from "@/components/About";
 import Experience from "@/components/Experience";
 import Tech from "@/components/Tech";
 import Works from "@/components/Works";
-import Feedbacks from "@/components/Feedbacks";
 import Contact from "@/components/Contact";
 import { StarsCanvas } from "@/components/canvas";
 import LazyMount from "@/components/LazyMount";
@@ -63,7 +62,6 @@ export default function Home() {
         <Experience />
         <Tech />
         <Works />
-        <Feedbacks />
         <div className="relative z-0">
           <Contact />
           <LazyMount className="w-full h-auto absolute inset-0 z-[-1]">

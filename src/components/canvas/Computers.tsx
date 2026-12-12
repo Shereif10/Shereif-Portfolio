@@ -35,18 +35,17 @@ function Computers({ isMobile }: { isMobile: boolean }) {
   );
 }
 
-export default function ComputersCanvas() {
+export default function ComputersCanvas({ active = true }: { active?: boolean }) {
   const isMobile = useMediaQuery("(max-width: 500px)");
 
   return (
     <Canvas
       aria-hidden
-      frameloop="demand"
+      frameloop={active ? "demand" : "never"}
       // PCF shadows: what three.js already fell back to (soft PCF was removed).
       shadows="percentage"
-      dpr={[1, 2]}
+      dpr={[1, 1.5]}
       camera={{ position: [20, 3, 5], fov: 25 }}
-      gl={{ preserveDrawingBuffer: true }}
     >
       <Suspense fallback={<CanvasLoader />}>
         <OrbitControls
