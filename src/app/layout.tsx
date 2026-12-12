@@ -4,10 +4,10 @@ import MotionProvider from "@/components/MotionProvider";
 import { contact, siteUrl } from "@/data";
 import "./globals.css";
 
-// Only the weights used on the site (400–900).
+// Only the weights used on the site (regular, medium, bold, black).
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+  weight: ["400", "500", "700", "900"],
   variable: "--font-poppins",
   display: "swap",
 });

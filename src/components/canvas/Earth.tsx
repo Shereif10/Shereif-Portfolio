@@ -27,7 +27,7 @@ export default function EarthCanvas() {
       <Canvas
           shadows="percentage"
           frameloop={visible ? "always" : "never"}
-          gl={{ preserveDrawingBuffer: true }}
+          dpr={[1, 1.5]}
           camera={{ fov: 45, near: 0.1, far: 200, position: [-4, 3, 6] }}
         >
           <Suspense fallback={<CanvasLoader />}>

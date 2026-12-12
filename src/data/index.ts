@@ -56,9 +56,9 @@ export const overview =
   "I'm a Frontend Developer with 2+ years of hands-on experience building and delivering production websites and web applications with React, Next.js, TypeScript and Shopify. I turn Figma designs into production-ready, responsive interfaces, build reusable components, and implement Arabic/English RTL/LTR experiences. Currently I'm the Web Team Lead at Respect Marketing Agency, staying hands-on with frontend implementation and technical delivery. Let's work together to bring your ideas to life!";
 
 export const services: Service[] = [
-  { title: "Web Developer", icon: `${siteBasePath}/images/services/web.png` },
-  { title: "React Framework", icon: `${siteBasePath}/images/services/mobile.png` },
-  { title: "Responsive Web Apps", icon: `${siteBasePath}/images/services/backend.png` },
+  { title: "Web Developer", icon: `${siteBasePath}/images/services/web.webp` },
+  { title: "React Framework", icon: `${siteBasePath}/images/services/mobile.webp` },
+  { title: "Responsive Web Apps", icon: `${siteBasePath}/images/services/backend.webp` },
 ];
 
 // Skills rendered as 3D balls. Sources: the original portfolio and the CV.
@@ -179,7 +179,7 @@ export const projects: Project[] = [
       { name: "FramerMotion", color: "blue-text-gradient" },
       { name: "Resend", color: "green-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/rowad.jpg`,
+    image: `${siteBasePath}/images/projects/rowad.webp`,
     live_link: "https://rowadalqimma.com/en",
   },
   {
@@ -192,7 +192,7 @@ export const projects: Project[] = [
       { name: "JavaScript", color: "pink-text-gradient" },
       { name: "GSAP", color: "blue-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/axis.jpg`,
+    image: `${siteBasePath}/images/projects/axis.webp`,
     imagePosition: "right",
     live_link: "https://shereif10.github.io/axis-restaurant/",
   },
@@ -204,7 +204,7 @@ export const projects: Project[] = [
       { name: "Next.js", color: "blue-text-gradient" },
       { name: "Tailwind", color: "green-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/soun.jpg`,
+    image: `${siteBasePath}/images/projects/soun.webp`,
     imagePosition: "left",
     live_link: "https://soun-theta.vercel.app/en",
   },
@@ -217,7 +217,7 @@ export const projects: Project[] = [
       { name: "CSS", color: "green-text-gradient" },
       { name: "JavaScript", color: "pink-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/primeshield.jpg`,
+    image: `${siteBasePath}/images/projects/primeshield.webp`,
     live_link: "https://www.primeshield.com.sa/",
   },
   {
@@ -230,7 +230,7 @@ export const projects: Project[] = [
       { name: "JavaScript", color: "pink-text-gradient" },
       { name: "GSAP", color: "blue-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/adriloka.jpg`,
+    image: `${siteBasePath}/images/projects/adriloka.webp`,
     imagePosition: "left",
     live_link: "https://shereif10.github.io/Adri-Loka/",
   },
@@ -242,7 +242,7 @@ export const projects: Project[] = [
       { name: "Next.js", color: "blue-text-gradient" },
       { name: "Tailwind", color: "green-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/fitrah.jpg`,
+    image: `${siteBasePath}/images/projects/fitrah.webp`,
     imagePosition: "left",
     live_link: "https://fitrah-academy.com/",
   },
@@ -257,7 +257,7 @@ export const projects: Project[] = [
       { name: "Tailwind", color: "blue-text-gradient" },
       { name: "Firebase", color: "green-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/flywings.jpg`,
+    image: `${siteBasePath}/images/projects/flywings.webp`,
     live_link: "https://www.bflywings.com/",
   },
   {
@@ -270,7 +270,7 @@ export const projects: Project[] = [
       { name: "JavaScript", color: "pink-text-gradient" },
       { name: "GraphQL", color: "blue-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/niche.jpg`,
+    image: `${siteBasePath}/images/projects/niche.webp`,
     live_link: "https://nichestoreeg.com/",
   },
 ];
@@ -286,8 +286,9 @@ export const archivedProjects: Project[] = [
       { name: "HTML", color: "blue-text-gradient" },
       { name: "CSS", color: "green-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/fokir.jpg`,
+    image: `${siteBasePath}/images/projects/fokir.webp`,
     source_code_link: "https://github.com/Shereif10/Fokir",
+    live_link: "https://shereif10.github.io/Fokir/",
   },
   {
     name: "DevFolio",
@@ -298,8 +299,9 @@ export const archivedProjects: Project[] = [
       { name: "CSS", color: "green-text-gradient" },
       { name: "Bootstrap", color: "pink-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/devfolio.jpg`,
+    image: `${siteBasePath}/images/projects/devfolio.webp`,
     source_code_link: "https://github.com/Shereif10/DevFolio",
+    live_link: "https://shereif10.github.io/DevFolio/",
   },
   {
     name: "Daniels",
@@ -310,8 +312,9 @@ export const archivedProjects: Project[] = [
       { name: "CSS", color: "green-text-gradient" },
       { name: "Bootstrap", color: "pink-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/daniels.jpg`,
+    image: `${siteBasePath}/images/projects/daniels.webp`,
     source_code_link: "https://github.com/Shereif10/Daniel",
+    live_link: "https://shereif10.github.io/Daniel/",
   },
   {
     name: "Smart Login",
@@ -323,8 +326,9 @@ export const archivedProjects: Project[] = [
       { name: "Bootstrap", color: "pink-text-gradient" },
       { name: "JS", color: "blue-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/smart.jpg`,
+    image: `${siteBasePath}/images/projects/smart.webp`,
     source_code_link: "https://github.com/Shereif10/Smart-Login",
+    live_link: "https://shereif10.github.io/Smart-Login/",
   },
   {
     name: "CRUD",
@@ -336,8 +340,9 @@ export const archivedProjects: Project[] = [
       { name: "Bootstrap", color: "pink-text-gradient" },
       { name: "JS", color: "blue-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/crud.jpg`,
+    image: `${siteBasePath}/images/projects/crud.webp`,
     source_code_link: "https://github.com/Shereif10/CRUD",
+    live_link: "https://shereif10.github.io/CRUD/",
   },
   {
     name: "BookMark",
@@ -350,8 +355,9 @@ export const archivedProjects: Project[] = [
       { name: "JS", color: "blue-text-gradient" },
       { name: "SweetAlert", color: "green-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/bookmark.jpg`,
+    image: `${siteBasePath}/images/projects/bookmark.webp`,
     source_code_link: "https://github.com/Shereif10/BookMark",
+    live_link: "https://shereif10.github.io/BookMark/",
   },
   {
     name: "Weather",
@@ -364,7 +370,7 @@ export const archivedProjects: Project[] = [
       { name: "JS", color: "blue-text-gradient" },
       { name: "API", color: "green-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/weather.jpg`,
+    image: `${siteBasePath}/images/projects/weather.webp`,
     source_code_link: "https://github.com/Shereif10/weather",
   },
   {
@@ -378,8 +384,9 @@ export const archivedProjects: Project[] = [
       { name: "JS", color: "blue-text-gradient" },
       { name: "API", color: "green-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/yummy.jpg`,
+    image: `${siteBasePath}/images/projects/yummy.webp`,
     source_code_link: "https://github.com/Shereif10/Yummy",
+    live_link: "https://shereif10.github.io/Yummy/",
   },
   {
     name: "Start Framework",
@@ -392,10 +399,41 @@ export const archivedProjects: Project[] = [
       { name: "JS", color: "blue-text-gradient" },
       { name: "React", color: "green-text-gradient" },
     ],
-    image: `${siteBasePath}/images/projects/start.jpg`,
+    image: `${siteBasePath}/images/projects/start.webp`,
     source_code_link: "https://github.com/Shereif10/start-framework",
   },
 ];
+
+
+// The order the grid renders in. Strongest client work leads and closes the
+// grid; the older learning projects are spread through the middle so none of
+// them land in the first or the last row at any breakpoint.
+export const projectOrder: string[] = [
+  "Civilia Developments",
+  "Rowad Al Qimma",
+  "Axis Restaurant",
+  "Fokir",
+  "DevFolio",
+  "Soun",
+  "Daniels",
+  "Prime Shield",
+  "Smart Login",
+  "CRUD",
+  "Adri Loka",
+  "BookMark",
+  "Weather",
+  "Yummy",
+  "Start Framework",
+  "Fitrah Academy",
+  "Flywings Academy",
+  "Niche Store",
+];
+
+export const portfolioProjects: Project[] = projectOrder.map((name) => {
+  const project = [...projects, ...archivedProjects].find((p) => p.name === name);
+  if (!project) throw new Error(`projectOrder names an unknown project: ${name}`);
+  return project;
+});
 
 // Contact details exactly as they appear in the CV.
 export const contact = {

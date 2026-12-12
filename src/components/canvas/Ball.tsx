@@ -79,6 +79,7 @@ export default function BallsCanvas({ active }: { active: boolean }) {
     <Canvas
       aria-hidden
       frameloop={active ? "always" : "never"}
+      dpr={[1, 1.5]}
       style={{
         position: "fixed",
         inset: 0,

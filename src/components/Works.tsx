@@ -6,7 +6,7 @@ import Tilt from "./ui/Tilt";
 import SectionWrapper from "@/hoc/SectionWrapper";
 import { styles } from "@/lib/styles";
 import { fadeIn, textVariant } from "@/lib/motion";
-import { projects, worksIntro, type Project } from "@/data";
+import { portfolioProjects, worksIntro, type Project } from "@/data";
 
 const imagePositionClass = {
   left: "object-left-top",
@@ -33,6 +33,24 @@ function ExternalLinkIcon() {
   );
 }
 
+function CodeIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="w-4 h-4"
+      aria-hidden
+    >
+      <path d="m8 6-6 6 6 6" />
+      <path d="m16 6 6 6-6 6" />
+    </svg>
+  );
+}
+
 // The section is taller than 4 viewports on phones, so the shared "25% of the
 // section in view" trigger can never fire there. Each element reveals itself
 // when it scrolls into view instead.
@@ -54,6 +72,7 @@ function ProjectCard({
   image,
   imagePosition = "center",
   live_link,
+  source_code_link,
 }: Project & { index: number }) {
   return (
     <motion.div
@@ -94,17 +113,17 @@ function ProjectCard({
           ))}
         </ul>
 
-        {live_link && (
+        {(live_link || source_code_link) && (
           <div className="mt-auto pt-5">
             <a
-              href={live_link}
+              href={live_link || source_code_link}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 black-gradient py-3 px-6 rounded-xl text-white text-[14px] font-bold"
             >
-              View Project
+              {live_link ? "View Project" : "Code"}
               <span className="sr-only">: {name} (opens in a new tab)</span>
-              <ExternalLinkIcon />
+              {live_link ? <ExternalLinkIcon /> : <CodeIcon />}
             </a>
           </div>
         )}
@@ -132,7 +151,7 @@ function Works() {
       </div>
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-7">
-        {projects.map((project, index) => (
+        {portfolioProjects.map((project, index) => (
           <ProjectCard key={project.name} index={index} {...project} />
         ))}
       </div>

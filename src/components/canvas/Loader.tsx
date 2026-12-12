@@ -35,7 +35,9 @@ export default function CanvasLoader() {
     });
 
     const spinner = document.createElement("span");
-    spinner.className = "canvas-load";
+    // The stylesheet styles `.canvas-loader` (the spinner); `.canvas-load` never
+    // matched anything, which left a bare percentage floating on the page.
+    spinner.className = "canvas-loader";
 
     const text = document.createElement("p");
     Object.assign(text.style, {
