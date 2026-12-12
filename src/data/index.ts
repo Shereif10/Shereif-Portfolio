@@ -169,6 +169,29 @@ export const projects: Project[] = [
     live_link: "https://civiliadevelopments.com/en",
   },
   {
+    name: "Respect Marketing Agency",
+    description:
+      "Bilingual English/Arabic website for RESPECT, a marketing agency in Egypt: a cinematic intro, a selected-work showcase across its client brands, and services, about and contact pages.",
+    tags: [
+      { name: "Next.js", color: "blue-text-gradient" },
+      { name: "RTL/LTR", color: "green-text-gradient" },
+    ],
+    image: `${siteBasePath}/images/projects/respect.webp`,
+    live_link: "https://respect-solutions.com/",
+  },
+  {
+    name: "Dumbo Nursery",
+    description:
+      "Bilingual English/Arabic site for DUMBO Nursery in New Banha: programs, learning and activities, safety and care, services and admissions, with a book-a-visit flow.",
+    tags: [
+      { name: "Next.js", color: "blue-text-gradient" },
+      { name: "TypeScript", color: "green-text-gradient" },
+      { name: "Tailwind", color: "pink-text-gradient" },
+    ],
+    image: `${siteBasePath}/images/projects/dumbo.webp`,
+    live_link: "https://shereif10.github.io/dumbo/",
+  },
+  {
     name: "Rowad Al Qimma",
     description:
       "Bilingual website for a firm helping companies establish their business in Saudi Arabia, with RTL/LTR layouts.",
@@ -274,166 +297,6 @@ export const projects: Project[] = [
     live_link: "https://nichestoreeg.com/",
   },
 ];
-
-// Learning projects from the original portfolio. Not rendered since the
-// official project list above replaced them; kept so they can be restored.
-export const archivedProjects: Project[] = [
-  {
-    name: "Fokir",
-    description:
-      "Fokir template shows my skills in using HTML and CSS , and using those skills to create a responsive websites and a beautiful user interface.",
-    tags: [
-      { name: "HTML", color: "blue-text-gradient" },
-      { name: "CSS", color: "green-text-gradient" },
-    ],
-    image: `${siteBasePath}/images/projects/fokir.webp`,
-    source_code_link: "https://github.com/Shereif10/Fokir",
-    live_link: "https://shereif10.github.io/Fokir/",
-  },
-  {
-    name: "DevFolio",
-    description:
-      "A DavFolio template explaining Morgan Freeman's work. The template also shows an overview of Morgan's skills, services , projects, customer feedback and a contact page.",
-    tags: [
-      { name: "HTML", color: "blue-text-gradient" },
-      { name: "CSS", color: "green-text-gradient" },
-      { name: "Bootstrap", color: "pink-text-gradient" },
-    ],
-    image: `${siteBasePath}/images/projects/devfolio.webp`,
-    source_code_link: "https://github.com/Shereif10/DevFolio",
-    live_link: "https://shereif10.github.io/DevFolio/",
-  },
-  {
-    name: "Daniels",
-    description:
-      "Daniel's template was an exam in the form of a portfolio website to use what I learned in HTML, CSS, and Bootstrab to create a responsive website..",
-    tags: [
-      { name: "HTML", color: "blue-text-gradient" },
-      { name: "CSS", color: "green-text-gradient" },
-      { name: "Bootstrap", color: "pink-text-gradient" },
-    ],
-    image: `${siteBasePath}/images/projects/daniels.webp`,
-    source_code_link: "https://github.com/Shereif10/Daniel",
-    live_link: "https://shereif10.github.io/Daniel/",
-  },
-  {
-    name: "Smart Login",
-    description:
-      "Smart login is a thumbnail of the authentication page. You can create an account by username, email and password. You can also login or logout from the website.",
-    tags: [
-      { name: "HTML", color: "blue-text-gradient" },
-      { name: "CSS", color: "green-text-gradient" },
-      { name: "Bootstrap", color: "pink-text-gradient" },
-      { name: "JS", color: "blue-text-gradient" },
-    ],
-    image: `${siteBasePath}/images/projects/smart.webp`,
-    source_code_link: "https://github.com/Shereif10/Smart-Login",
-    live_link: "https://shereif10.github.io/Smart-Login/",
-  },
-  {
-    name: "CRUD",
-    description:
-      "CRUD system makes you add product by product name, price, category and description. It also display all of products in a list so you can search, update and delete.",
-    tags: [
-      { name: "HTML", color: "blue-text-gradient" },
-      { name: "CSS", color: "green-text-gradient" },
-      { name: "Bootstrap", color: "pink-text-gradient" },
-      { name: "JS", color: "blue-text-gradient" },
-    ],
-    image: `${siteBasePath}/images/projects/crud.webp`,
-    source_code_link: "https://github.com/Shereif10/CRUD",
-    live_link: "https://shereif10.github.io/CRUD/",
-  },
-  {
-    name: "BookMark",
-    description:
-      "Bookmark is a website that allows you add the book name and the book URL and display it in a list. So you can delete any item or visit the book site. ",
-    tags: [
-      { name: "HTML", color: "blue-text-gradient" },
-      { name: "CSS", color: "green-text-gradient" },
-      { name: "Bootstrap", color: "pink-text-gradient" },
-      { name: "JS", color: "blue-text-gradient" },
-      { name: "SweetAlert", color: "green-text-gradient" },
-    ],
-    image: `${siteBasePath}/images/projects/bookmark.webp`,
-    source_code_link: "https://github.com/Shereif10/BookMark",
-    live_link: "https://shereif10.github.io/BookMark/",
-  },
-  {
-    name: "Weather",
-    description:
-      "Weather app knows your location and display the temperatures for the next 3 days. You can also search for temperatures in any city in the world.",
-    tags: [
-      { name: "HTML", color: "blue-text-gradient" },
-      { name: "CSS", color: "green-text-gradient" },
-      { name: "Bootstrap", color: "pink-text-gradient" },
-      { name: "JS", color: "blue-text-gradient" },
-      { name: "API", color: "green-text-gradient" },
-    ],
-    image: `${siteBasePath}/images/projects/weather.webp`,
-    source_code_link: "https://github.com/Shereif10/weather",
-  },
-  {
-    name: "Yummy",
-    description:
-      "yummy is a website that displays popular meals in various countries of the world.  When you click on any meal, the meal details are displayed.You can also search for any meal.",
-    tags: [
-      { name: "HTML", color: "blue-text-gradient" },
-      { name: "CSS", color: "green-text-gradient" },
-      { name: "Bootstrap", color: "pink-text-gradient" },
-      { name: "JS", color: "blue-text-gradient" },
-      { name: "API", color: "green-text-gradient" },
-    ],
-    image: `${siteBasePath}/images/projects/yummy.webp`,
-    source_code_link: "https://github.com/Shereif10/Yummy",
-    live_link: "https://shereif10.github.io/Yummy/",
-  },
-  {
-    name: "Start Framework",
-    description:
-      "Start framework is a simple website to start the React journey. It contains more than one page. You can navigate through each page using router.",
-    tags: [
-      { name: "HTML", color: "blue-text-gradient" },
-      { name: "CSS", color: "green-text-gradient" },
-      { name: "Bootstrap", color: "pink-text-gradient" },
-      { name: "JS", color: "blue-text-gradient" },
-      { name: "React", color: "green-text-gradient" },
-    ],
-    image: `${siteBasePath}/images/projects/start.webp`,
-    source_code_link: "https://github.com/Shereif10/start-framework",
-  },
-];
-
-
-// The order the grid renders in. Strongest client work leads and closes the
-// grid; the older learning projects are spread through the middle so none of
-// them land in the first or the last row at any breakpoint.
-export const projectOrder: string[] = [
-  "Civilia Developments",
-  "Rowad Al Qimma",
-  "Axis Restaurant",
-  "Fokir",
-  "DevFolio",
-  "Soun",
-  "Daniels",
-  "Prime Shield",
-  "Smart Login",
-  "CRUD",
-  "Adri Loka",
-  "BookMark",
-  "Weather",
-  "Yummy",
-  "Start Framework",
-  "Fitrah Academy",
-  "Flywings Academy",
-  "Niche Store",
-];
-
-export const portfolioProjects: Project[] = projectOrder.map((name) => {
-  const project = [...projects, ...archivedProjects].find((p) => p.name === name);
-  if (!project) throw new Error(`projectOrder names an unknown project: ${name}`);
-  return project;
-});
 
 // Contact details exactly as they appear in the CV.
 export const contact = {

@@ -6,7 +6,7 @@ import Tilt from "./ui/Tilt";
 import SectionWrapper from "@/hoc/SectionWrapper";
 import { styles } from "@/lib/styles";
 import { fadeIn, textVariant } from "@/lib/motion";
-import { portfolioProjects, worksIntro, type Project } from "@/data";
+import { projects, worksIntro, type Project } from "@/data";
 
 const imagePositionClass = {
   left: "object-left-top",
@@ -151,7 +151,7 @@ function Works() {
       </div>
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-7">
-        {portfolioProjects.map((project, index) => (
+        {projects.map((project, index) => (
           <ProjectCard key={project.name} index={index} {...project} />
         ))}
       </div>
